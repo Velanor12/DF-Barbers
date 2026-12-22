@@ -1,0 +1,205 @@
+:root {
+    --auth-navy: #142844;
+    --auth-red: #ee1f2c;
+    --auth-beige: #f3eee3;
+    --auth-beige-dark: #e7dece;
+}
+
+.customer-auth-area main {
+    min-height: 0;
+}
+
+.customer-auth {
+    position: relative;
+    min-height: max(650px, calc(100vh - 100px));
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: hidden;
+    padding: 58px clamp(24px, 8vw, 120px);
+    background: url('uploads/customer-auth-background.png') center / cover no-repeat;
+}
+
+.customer-auth__card {
+    position: relative;
+    width: min(470px, 100%);
+    padding: 34px clamp(24px, 5vw, 43px);
+    border: 1px solid rgb(243 238 227 / 65%);
+    border-radius: 12px;
+    background: rgb(20 40 68 / 94%);
+    box-shadow: 0 20px 65px rgb(0 0 0 / 32%);
+    color: var(--auth-beige);
+}
+
+.customer-auth__brand {
+    display: grid;
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 15px;
+    place-items: center;
+}
+
+.customer-auth__brand img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.customer-auth__eyebrow {
+    display: block;
+    color: var(--auth-red);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.customer-auth__card h1 {
+    margin: 8px 0 7px;
+    color: var(--auth-beige);
+    font: 600 clamp(30px, 5vw, 38px)/1.15 var(--serif);
+    text-align: center;
+}
+
+.customer-auth__intro {
+    margin: 0;
+    color: rgb(243 238 227 / 78%);
+    text-align: center;
+}
+
+.customer-auth__message {
+    margin: 20px 0 0;
+    padding: 11px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.customer-auth__message--error {
+    border: 1px solid rgb(238 31 44 / 38%);
+    background: #f8e2df;
+    color: #8b1b25;
+}
+
+.customer-auth__form {
+    display: grid;
+    gap: 16px;
+    margin-top: 23px;
+}
+
+.customer-auth__form .field {
+    gap: 7px;
+}
+
+.customer-auth__form .field label {
+    color: var(--auth-beige);
+    font-size: 13px;
+}
+
+.customer-auth__form .field input {
+    min-height: 48px;
+    padding: 11px 13px;
+    border: 1px solid rgb(243 238 227 / 60%);
+    border-radius: 5px;
+    background: var(--auth-beige);
+    color: var(--auth-navy);
+}
+
+.customer-auth__form .field input:focus {
+    border-color: var(--auth-red);
+    box-shadow: 0 0 0 3px rgb(238 31 44 / 18%);
+}
+
+.customer-auth__form button {
+    width: 100%;
+    min-height: 49px;
+    margin-top: 3px;
+    border-radius: 5px;
+    background: var(--auth-red);
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: .03em;
+}
+
+.customer-auth__form button:hover {
+    background: #ca1925;
+}
+
+.customer-auth__note,
+.customer-auth__admin {
+    margin: 18px 0 0;
+    color: rgb(243 238 227 / 82%);
+    font-size: 13px;
+    text-align: center;
+}
+
+.customer-auth__admin {
+    margin-top: 11px;
+    font-size: 12px;
+}
+
+.customer-auth__note a,
+.customer-auth__admin a {
+    color: var(--auth-beige);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--auth-red);
+    text-underline-offset: 3px;
+}
+
+.customer-auth__note a:hover,
+.customer-auth__admin a:hover {
+    color: #fff;
+}
+
+.customer-auth--register {
+    min-height: max(760px, calc(100vh - 100px));
+}
+
+.customer-auth--register .customer-auth__card {
+    width: min(510px, 100%);
+    padding-top: 27px;
+    padding-bottom: 27px;
+}
+
+.customer-auth--register .customer-auth__brand {
+    width: 68px;
+    height: 68px;
+    margin-bottom: 10px;
+}
+
+.customer-auth--register .customer-auth__form {
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.customer-auth--register .customer-auth__form .field input {
+    min-height: 43px;
+}
+
+.customer-auth-area .flash-success {
+    border: 1px solid var(--auth-beige-dark);
+    background: var(--auth-beige);
+    color: var(--auth-navy);
+}
+
+.customer-auth-area > main > .flash-error {
+    border: 1px solid rgb(238 31 44 / 38%);
+    background: #f8e2df;
+    color: #8b1b25;
+}
+
+@media (max-width: 520px) {
+    .customer-auth,
+    .customer-auth--register {
+        min-height: 0;
+        justify-content: center;
+        padding: 36px 16px;
+        background-position: center;
+    }
+
+    .customer-auth__card,
+    .customer-auth--register .customer-auth__card {
+        padding: 25px 21px;
+    }
+}
